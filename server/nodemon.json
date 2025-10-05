@@ -1,0 +1,5 @@
+{
+  "watch": ["src"],
+  "ext": "ts,js,json",
+  "exec": "NODE_OPTIONS='--loader ts-node/esm' node --no-warnings --enable-source-maps src/index.ts"
+}
